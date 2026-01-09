@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ortho Baruc - Incio</title>
+
+    <!-- Bootstrap 5.2 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- FullCalendar CSS (optional, bundle contains CSS too) -->
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.min.css" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/avatar.css">
+    <link rel="stylesheet" href="css/card.css">
+    <link rel="stylesheet" href="css/keyframes.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/notificasion.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/buscador.css">
+    <link rel="stylesheet" href="css/boton.css">
+    <link rel="stylesheet" href="css/dark.css">
+    <link rel="stylesheet" href="css/calendar.css">
+    <link rel="stylesheet" href="css/tabla.css">
+
+</head>
+
+<body>
+    <!-- navbar web -->
+    <nav class="navbar navbar-expand-md navbar-expand-lg bg-white d-none d-md-block">
+        <div class="container-fluid">
+            <img src="../assets/img/Logo_OrthoBaruc.png" alt="Logo" width="6%">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-4">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-grid-fill"></i> Inicio</a></li>
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle active" href="#" id="solucionesDropdown" data-bs-toggle="dropdown"><i class="bi bi-calendar3"></i> Cirugias</a>
+                        <div class="dropdown-menu">
+                            <div class="container">
+                                <div class="row">
+                                    <!-- Columna 1 -->
+                                    <div class="col-lg-4 mega-column">
+                                        <h6>Solicitudes de Cirugias</h6>
+                                        <a href="calendario.html">Calendario</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="listCalendar.html">Lista de Cirugias Activas</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-mortarboard"></i> Medico</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-hospital"></i> Hospital</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-people"></i> Pacientes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-wallet"></i> Contabilidad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-activity"></i> RH</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-person-check"></i> Usuarios</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-file-person"></i> Rol de Usuarios</a></li> -->
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle active" href="#" id="solucionesDropdown" data-bs-toggle="dropdown"><i class="bi bi-box-seam"></i> Almacen</a>
+                        <div class="dropdown-menu">
+                            <div class="container">
+                                <div class="row">
+                                    <!-- Columna 1 -->
+                                    <div class="col-lg-4 mega-column">
+                                        <h6>Requisición de compra</h6>
+                                        <a href="#">Porveedor</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Altas y Bajas de Instrumental</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Equipos Nuevos</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                    </div>
+
+                                    <!-- Columna 2 -->
+                                    <div class="col-lg-4 mega-column">
+                                        <h6>Inventario</h6>
+                                        <a href="#">Check List (Semanal)</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Inventario (Mensual)</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Caducidad</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Stock</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+                                    </div>
+
+                                    <!-- Columna 3 -->
+                                    <div class="col-lg-4 mega-column">
+                                        <h6>Equipos</h6>
+
+                                        <a href="#">Hojas de relación</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Funciones de equipos</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+
+                <!-- buscador -->
+                <form class="search-box ms-auto me-4">
+                    <input type="text" placeholder=" " />
+                    <button type="reset"></button>
+                </form>
+
+                <!-- notificacion -->
+                <div class="notif position-relative dropdown me-4">
+                    <button class="btn boton icon-btn position-relative" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-bell"></i>
+                    </button>
+                    <span class="badge-anim">3</span>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton1">
+                        <div class="dropdown-menu-header ps-3">
+                            NOTIFICACION
+                        </div>
+                        <div class="list-group">
+                            <a href="#" class="list-group-item list-group-item-action" aria-current="true">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h6 class="mb-1">Tornillos Canulados Acero 6.5</h6>
+                                    <small>Hace 3 días</small>
+                                </div>
+                                <p class="mb-1">Dr. Rocha</p>
+                                <small>ver detalle</small>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <H6 class="mb-1">Clavos Tens</H6>
+                                    <small class="text-muted">Hace 2 horas</small>
+                                </div>
+                                <p class="mb-1">Dr. Diosito</p>
+                                <small>ver detalle</small>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <H6 class="mb-1">Fijación lumbar 1 nivel</H6>
+                                    <small class="text-muted">Hace 18 minutos</small>
+                                </div>
+                                <p class="mb-1">Dr. Vargaz</p>
+                                <small>ver detalle</small>
+                            </a>
+                        </div>
+                        <div class="dropdown-menu-footer text-center">
+                            <small class="cursor">Ver Mas</small>
+                        </div>
+                    </ul>
+                </div>
+
+                <!-- dark -->
+                <button id="themeToggle" class="btn boton icon-btn position-relative me-2" title="Cambiar tema">
+                    <i class="bi bi-sun"></i>
+                </button>
+
+                <!-- perfil -->
+                <div class="dropdown">
+                    <button class="avatar-btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                        <div class="position-relative">
+                            <img src="../assets/img/team-4.jpg" alt="Avatar" class="avatar-img">
+                            <span class="status-dot"></span>
+                        </div>
+                        <!-- <i class="bi bi-three-dots-vertical fs-5"></i> -->
+                    </button>
+                    <ul class="dropdown-menu perfil dropdown-menu-dark dropdown-menu-end">
+                        <li class="dropdown-header">
+                            <span>Edwin Cime Chan</span>
+                            <small>Gerente</small>
+                        </li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="#"><i class="bi bi-person"></i> Ver perfil</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="bi bi-graph-up"></i> Analícis</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="bi bi-gear"></i> Ajustes</a></li>
+                        <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- navbar mobile -->
+    <nav class="navbar nav-mobile fixed-bottom d-md-none">
+        <ul class="nav justify-content-around bottom-nav boton-mobile">
+
+            <li class="nav-item">
+                <a class="nav-link active d-flex align-items-center gap-2" onclick="setActive(this)">
+                    <i class="bi bi-house-fill"></i><span>Inicio</span>
+                </a>
+            </li>
+
+            <li class="nav-item position-relative">
+                <a class="nav-link d-flex align-items-center gap-2" onclick="setActive(this)" data-bs-toggle="modal" href="#exampleModalToggle" role="button">
+                    <i class="bi bi-search"></i><span>Busqueda</span>
+                </a>
+            </li>
+
+            <li class="nav-item position-relative">
+                <a class="nav-link" onclick="setActive(this)">
+                    <i class="bi bi-plus-circle"></i>
+                    <!-- <span class="badge-alert"></span> -->
+                    <!-- 🔔 Notificaciones -->
+                </a>
+            </li>
+
+            <li class="nav-item position-relative">
+                <a class="nav-link d-flex align-items-center gap-2" onclick="setActive(this)">
+                    <i class="bi bi-clock-history"></i><span>Cirugia</span>
+                </a>
+            </li>
+
+            <li class="nav-item position-relative">
+                <a class="nav-link d-flex align-items-center gap-2" onclick="setActive(this)">
+                    <i class="bi bi-person"></i><span>Perfil</span>
+                </a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- Contenido web -->
+    <div class="content web d-none d-md-block">
+        <div class="row mt-5">
+            <div class="card-custom mt-3">
+                <!-- Top Section -->
+                <div class="header-bar mb-3">
+                    <h4 class="fw-bold">PROGRAMACIÓN</h4>
+
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn btn-outline-primary">CREAR NUEVO</button>
+
+                        <select class="form-select" style="width:150px;">
+                        <option>Todos</option>
+                        <option>Yusely</option>
+                        <option>Edwin</option>
+                    </select>
+                    </div>
+                </div>
+
+                <!-- Tabla -->
+                <div class="table-container">
+
+                    <table class="table table-striped align-middle table-responsive">
+                        <thead>
+                            <tr>
+                                <th class="sticky-id">#</th>
+                                <th><i class="bi bi-person"></i> Folio</th>
+                                <th><i class="bi bi-person"></i> Paciente</th>
+                                <th><i class="bi bi-calendar-week"></i> Fecha</th>
+                                <th><i class="bi bi-mortarboard"></i> Medico</th>
+                                <th><i class="bi bi-geo-alt"></i> Hopital</th>
+                                <th><i class="bi bi-flag"></i> Estatus</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>1</td>
+                                <td>E1001</td>
+                                <td class="sticky-id">EMILI CHAN GARCIA</td>
+                                <td>14 Oct, 2025</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/300?img=32" class="avatar"> DR. ALEJANDRE
+                                    </div>
+                                </td>
+                                <td>HUMANTI</td>
+                                <td><span class="status delivered">Confirmada</span></td>
+                                <td>
+                                    <div class="dropdown">
+
+                                        <!-- Botones combinados -->
+                                        <div class="btn-group">
+                                            <!-- <button class="btn btn-send">Send</button> -->
+
+                                            <button class="btn btn-arrow dropdown-toggle" data-bs-toggle="dropdown">
+                                                <i class="bi bi-three-dots-vertical"></i>
+                                            </button>
+
+                                            <ul class="dropdown-menu custom-menu">
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-eye"></i> Visualizar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-pencil-square"></i> Editar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-trash"></i> Delete
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>E1002</td>
+                                <td class="sticky-id">LEA LEWIN</td>
+                                <td>16 Oct, 2025</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/300?img=32" class="avatar"> DR.HERNANDEZ
+                                    </div>
+                                </td>
+                                <td>CMA PROGRESO</td>
+                                <td><span class="status pending">Pendiente</span></td>
+                                <td>
+                                    <div class="dropdown">
+
+                                        <!-- Botones combinados -->
+                                        <div class="btn-group">
+                                            <!-- <button class="btn btn-send">Send</button> -->
+
+                                            <button class="btn btn-arrow dropdown-toggle" data-bs-toggle="dropdown">
+                                                <i class="bi bi-three-dots-vertical"></i>
+                                            </button>
+
+                                            <ul class="dropdown-menu custom-menu">
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-eye"></i> Visualizar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-pencil-square"></i> Editar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-trash"></i> Delete
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>E1003</td>
+                                <td class="sticky-id">BARAJAS ACOPA JUAN RAMON</td>
+                                <td>19 Oct, 2025</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/300?img=32" class="avatar"> DR.VERA
+                                    </div>
+                                </td>
+                                <td>CL.SANTIAGO</td>
+                                <td><span class="status cancelled">Cancelada</span></td>
+                                <td>
+                                    <div class="dropdown">
+
+                                        <!-- Botones combinados -->
+                                        <div class="btn-group">
+                                            <!-- <button class="btn btn-send">Send</button> -->
+
+                                            <button class="btn btn-arrow dropdown-toggle" data-bs-toggle="dropdown">
+                                                <i class="bi bi-three-dots-vertical"></i>
+                                            </button>
+
+                                            <ul class="dropdown-menu custom-menu">
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-eye"></i> Visualizar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-pencil-square"></i> Editar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-trash"></i> Delete
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>E1004</td>
+                                <td class="sticky-id">EMILI CHAN GARCIA</td>
+                                <td>30 Oct, 2025</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/300?img=32" class="avatar"> DR. ALEJANDRE
+                                    </div>
+                                </td>
+                                <td>HUMANTI</td>
+                                <td><span class="status shipped">Cotizando</span></td>
+                                <td>
+                                    <div class="dropdown">
+
+                                        <!-- Botones combinados -->
+                                        <div class="btn-group">
+                                            <!-- <button class="btn btn-send">Send</button> -->
+
+                                            <button class="btn btn-arrow dropdown-toggle" data-bs-toggle="dropdown">
+                                                <i class="bi bi-three-dots-vertical"></i>
+                                            </button>
+                                            <ul class="dropdown-menu custom-menu">
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-eye"></i> Visualizar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-pencil-square"></i> Editar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="#">
+                                                        <i class="bi bi-trash"></i> Delete
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- contenido mobile -->
+    <div class="content d-md-none mobile">
+        <h1>hola mundo mobile</h1>
+    </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/dataTables.buttons.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.bootstrap5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/vfs_fonts.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.html5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.print.min.js"></script>
+    <!--  -->
+    <script>
+        function setActive(el) {
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+
+            el.classList.add('active');
+        }
+
+        const themeToggle = document.getElementById("themeToggle");
+        const body = document.body;
+
+        // Dark/Light mode toggle
+        if (localStorage.getItem("theme") === "dark") {
+            body.classList.add("dark");
+            themeToggle.innerHTML = '<i class="bi bi-moon"></i>';
+        }
+
+        themeToggle.addEventListener("click", () => {
+            body.classList.toggle("dark");
+            if (body.classList.contains("dark")) {
+                localStorage.setItem("theme", "dark");
+                themeToggle.innerHTML = '<i class="bi bi-moon"></i>';
+            } else {
+                localStorage.setItem("theme", "light");
+                themeToggle.innerHTML = '<i class="bi bi-sun"></i>';
+            }
+        });
+    </script>
+    <!-- <script>
+        $(document).ready(function() {
+            $('#tablaProductos').DataTable({
+                pageLength: 5,
+                lengthMenu: [5, 10, 20, 50],
+                dom: "<'row mb-3'<'col-md-6'l><'col-md-6 text-end'B>>" +
+                    "<'row'<'col-12'tr>>" +
+                    "<'row mt-2'<'col-md-6'i><'col-md-6'p>>",
+                buttons: [{
+                    extend: 'copy',
+                    text: 'Copiar'
+                }, {
+                    extend: 'excel',
+                    text: 'Excel'
+                }, {
+                    extend: 'csv',
+                    text: 'CSV'
+                }, {
+                    extend: 'pdf',
+                    text: 'PDF'
+                }, {
+                    extend: 'print',
+                    text: 'Imprimir'
+                }],
+                language: {
+                    url: "https://cdn.datatables.net/plug-ins/1.13.6/i18n/es-ES.json"
+                }
+            });
+        });
+    </script> -->
+
+</body>
+
+</html>

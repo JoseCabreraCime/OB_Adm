@@ -1,0 +1,154 @@
+.table-container {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 0 0px;
+    min-width: 850px;
+}
+
+thead th {
+    color: #6c6c6c;
+    font-weight: 600;
+    border: none !important;
+}
+
+
+/* FILA BASE */
+
+tbody tr {
+    background: #ffffff;
+    border-radius: 15px;
+    /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); */
+    transition: all 0.25s ease;
+}
+
+
+/* HOVER ANIMADO */
+
+tbody tr:hover {
+    /* transform: scale(1.015); */
+    /* box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12); */
+    background: #f7faff;
+}
+
+tbody td {
+    padding: 16px;
+    vertical-align: middle;
+    border: none !important;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.customer-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+}
+
+.status {
+    padding: 6px 16px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    white-space: nowrap;
+}
+
+.shipped {
+    background: #4da3ff;
+}
+
+.delivered {
+    background: #66d17c;
+}
+
+.pending {
+    background: #ffca3a;
+}
+
+.cancelled {
+    background: #ff6b81;
+}
+
+
+/* COLUMNA ID FIJA */
+
+.sticky-id {
+    position: sticky;
+    left: 0;
+    background: white !important;
+    z-index: 10;
+    font-weight: 700;
+}
+
+
+/* BOTÓN FLOTANTE (FAB) */
+
+.fab {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    width: 60px;
+    height: 60px;
+    background: #0d6efd;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    z-index: 999;
+}
+
+.fab:hover {
+    transform: scale(1.15);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+}
+
+
+/* SUB-FAB MENU (Opcional) */
+
+.fab-menu {
+    position: fixed;
+    bottom: 95px;
+    right: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 998;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.30s ease;
+}
+
+.fab-menu.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.fab-mini {
+    width: 48px;
+    height: 48px;
+    background: #343a40;
+    color: white;
+    border-radius: 50%;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}

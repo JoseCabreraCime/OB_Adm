@@ -1,0 +1,147 @@
+:root {
+    --bg-bar-dark: #16181c;
+    --bg-active-dark: #2b2d31;
+    --bg-bar-blue: #5188D1;
+    --icon-dark: #8d8f93;
+    --bg-body-dark: #1f2329;
+    --bg-bar-light: #e8e8e8;
+    --bg-active-light: #ffffff;
+    --icon-light: #7f7f7f;
+    --bg-body-light: #fafafa;
+    --transition: all 0.28s ease;
+}
+
+body {
+    /* background-color: var(--bg-body-dark); */
+    transition: var(--transition);
+}
+
+body.light {
+    background-color: var(--bg-body-light);
+}
+
+.bottom-nav {
+    width: 90%;
+    margin: 0 auto 15px;
+    padding: 10px 0;
+    border-radius: 28px;
+    background-color: var(--bg-active-light);
+    transition: var(--transition);
+    /* ⭐ Sombra Material Floating mejorada */
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+body.light .bottom-nav {
+    background-color: var(--bg-bar-light);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.nav-item a {
+    color: var(--icon-dark);
+    font-size: 14px;
+    transition: var(--transition);
+    position: relative;
+    transform: translateY(0);
+}
+
+body.light .nav-item a {
+    color: var(--icon-light);
+}
+
+.nav-mobile .nav-item i {
+    font-size: 22px;
+    transition: var(--transition);
+}
+
+
+/* Microanimación al tocar */
+
+.nav-item a:active i {
+    transform: scale(1.35);
+}
+
+.boton-mobile .nav-item a.active {
+    background: var(--bg-bar-blue);
+    color: #fff !important;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-weight: 500;
+    transform: scale(1.04);
+    opacity: 1;
+    filter: alpha(opacity=50);
+    zoom: 1;
+}
+
+body.light .nav-item a.active {
+    background: var(--bg-active-light);
+    color: #000 !important;
+}
+
+
+/* Badge de notificaciones ▼ */
+
+.badge-alert {
+    background: #ff4757;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    position: absolute;
+    top: -4px;
+    right: -2px;
+    border: 2px solid var(--bg-bar-dark);
+}
+
+body.light .badge-alert {
+    border-color: var(--bg-bar-light);
+}
+
+
+/* ✅ Ocultar textos por defecto */
+
+.nav-link span {
+    display: none;
+    opacity: 0;
+    transition: all .25s ease;
+}
+
+
+/* ✅ Mostrar el texto del activo con animación */
+
+.nav-link.active span {
+    display: inline;
+    opacity: 1;
+    font-size: x-small;
+}
+
+
+/* ✅ Landscape: siempre ocultar texto */
+
+@media (orientation: landscape) {
+    .nav-link span {
+        display: none !important;
+    }
+}
+
+
+/* Landscape + tablets → más ancho, más compacto */
+
+
+/* @media (orientation: landscape) {
+.bottom-nav {
+width: 70%;
+padding: 8px 0;
+}
+.nav-link span {
+display: none;
+}
+} */
+
+
+/* Botón tema */
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 2000;
+}

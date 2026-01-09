@@ -1,0 +1,29 @@
+.pagination-modern .page-link {
+    border: none;
+    padding: 10px 16px;
+    margin: 0 4px;
+    border-radius: 12px;
+    background: #f1f3f5;
+    color: #333;
+    font-weight: 500;
+    transition: all .25s ease;
+}
+
+.pagination-modern .page-link:hover {
+    background: #5188D1;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.25);
+}
+
+.pagination-modern .page-item.active .page-link {
+    background: #5188D1;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(13, 110, 253, 0.35);
+    transform: translateY(-3px);
+}
+
+.pagination-modern .page-item.disabled .page-link {
+    background: #e9ecef;
+    color: #adb5bd;
+}

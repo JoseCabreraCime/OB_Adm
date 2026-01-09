@@ -1,0 +1,103 @@
+.doctor-name {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2f3e55;
+    margin-top: 10px;
+}
+
+.tabs-wrapper {
+    width: 35%;
+    background: #D6D6D6;
+    margin: auto;
+    border-radius: 40px;
+    border: solid 2px #fff;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .06);
+    margin-top: 15px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 5px 0;
+    text-align: center;
+    border-radius: 40px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: .3s ease;
+    color: #000000;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+#tab-description:checked~.tabs-wrapper label[for="tab-description"],
+#tab-location:checked~.tabs-wrapper label[for="tab-location"] {
+    background: #ffffff;
+    color: #000000;
+    /* box-shadow: 0 0 6px rgba(76, 111, 255, .5); */
+}
+
+
+/* Contenido condicional */
+
+#description-content,
+#location-content {
+    display: none;
+    animation: fadeIn .6s ease forwards;
+}
+
+#tab-description:checked~#description-content {
+    display: block;
+}
+
+#tab-location:checked~#location-content {
+    display: block;
+}
+
+
+/* Tarjetas */
+
+
+/* Tag buttons */
+
+.tag-btn {
+    background: #f5f5f5;
+    border-radius: 30px;
+    padding: 6px 14px;
+    font-size: .8rem;
+    margin-right: 6px;
+    border-color: transparent;
+}
+
+.tag-btn-primary {
+    background: #5188D1;
+    border-radius: 30px;
+    padding: 6px 14px;
+    font-size: .8rem;
+    margin-right: 6px;
+    border-color: transparent;
+    color: #ffffff;
+}
+
+
+/* Dotted vertical line */
+
+.dotted-line {
+    width: 2px;
+    height: 80px;
+    border-left: 2px dashed #99acc4;
+    margin: 5px auto;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+
+.modal-content {
+    background-color: #F7F6F6;
+}
+
+.modal-header {
+    border-bottom: transparent;
+}

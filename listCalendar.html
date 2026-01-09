@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ortho Baruc - Incio</title>
+
+    <!-- Bootstrap 5.2 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- FullCalendar CSS (optional, bundle contains CSS too) -->
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.min.css" rel="stylesheet">
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/avatar.css">
+    <link rel="stylesheet" href="css/boton.css">
+    <link rel="stylesheet" href="css/buscador.css">
+    <link rel="stylesheet" href="css/calendar.css">
+    <link rel="stylesheet" href="css/card.css">
+    <link rel="stylesheet" href="css/dark.css">
+    <link rel="stylesheet" href="css/dropdown.css">
+    <link rel="stylesheet" href="css/keyframes.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/notificasion.css">
+    <link rel="stylesheet" href="css/paginador.css">
+    <link rel="stylesheet" href="css/tabla.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+    <!-- navbar web -->
+    <nav class="navbar navbar-expand-md navbar-expand-lg bg-white d-none d-md-block">
+        <div class="container-fluid">
+            <img src="../assets/img/Logo_OrthoBaruc.png" alt="Logo" width="6%">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-4">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-grid"></i> Inicio</a></li>
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle active" href="#" id="solucionesDropdown" data-bs-toggle="dropdown"><i class="bi bi-calendar3"></i> Cirugias</a>
+                        <div class="dropdown-menu">
+                            <div class="container">
+                                <div class="row">
+                                    <!-- Columna 1 -->
+                                    <div class="col-lg-5 mega-column">
+                                        <h6>Solicitudes de Cirugias</h6>
+                                        <a href="calendario.html">Calendario</a>
+                                        <p>Puedes visualizar las cirugias programadas de la semana, mes, año. </p>
+
+                                        <a href="listCalendar.html">Lista de Cirugias Semanal</a>
+                                        <p>Puedes visualizar las cirugias programadas para la semana.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-mortarboard"></i> Medico</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-hospital"></i> Hospital</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-people"></i> Pacientes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-wallet"></i> Contabilidad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-activity"></i> RH</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-person-check"></i> Usuarios</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-file-person"></i> Rol de Usuarios</a></li> -->
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle active" href="#" id="solucionesDropdown" data-bs-toggle="dropdown"><i class="bi bi-box-seam"></i> Almacen</a>
+                        <div class="dropdown-menu">
+                            <div class="container">
+                                <div class="row">
+                                    <!-- Columna 1 -->
+                                    <div class="col-lg-4 mega-column">
+                                        <h6>Requisición de compra</h6>
+                                        <a href="#">Porveedor</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Altas y Bajas de Instrumental</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Equipos Nuevos</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                    </div>
+
+                                    <!-- Columna 2 -->
+                                    <div class="col-lg-4 mega-column">
+                                        <h6>Inventario</h6>
+                                        <a href="#">Check List (Semanal)</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Inventario (Mensual)</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Caducidad</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Stock</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+                                    </div>
+
+                                    <!-- Columna 3 -->
+                                    <div class="col-lg-4 mega-column">
+                                        <h6>Equipos</h6>
+
+                                        <a href="#">Hojas de relación</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                        <a href="#">Funciones de equipos</a>
+                                        <p>Lorem ipsum dolor sit, amet consectetur </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-browser-chrome"></i> Web</a></li> -->
+                </ul>
+
+                <!-- buscador -->
+                <form class="search-box ms-auto me-4">
+                    <input type="text" placeholder=" " />
+                    <button type="reset"></button>
+                </form>
+
+                <!-- notificacion -->
+                <div class="notif position-relative dropdown me-4">
+                    <button class="btn boton icon-btn position-relative" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-bell"></i>
+                    </button>
+                    <span class="badge-anim">3</span>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton1">
+                        <div class="dropdown-menu-header ps-3">
+                            NOTIFICACION
+                        </div>
+                        <div class="list-group">
+                            <a href="#" class="list-group-item list-group-item-action" aria-current="true">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h6 class="mb-1">Tornillos Canulados Acero 6.5</h6>
+                                    <small>Hace 3 días</small>
+                                </div>
+                                <p class="mb-1">Dr. Rocha</p>
+                                <small>ver detalle</small>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <H6 class="mb-1">Clavos Tens</H6>
+                                    <small class="text-muted">Hace 2 horas</small>
+                                </div>
+                                <p class="mb-1">Dr. Diosito</p>
+                                <small>ver detalle</small>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <H6 class="mb-1">Fijación lumbar 1 nivel</H6>
+                                    <small class="text-muted">Hace 18 minutos</small>
+                                </div>
+                                <p class="mb-1">Dr. Vargaz</p>
+                                <small>ver detalle</small>
+                            </a>
+                        </div>
+                        <div class="dropdown-menu-footer text-center">
+                            <small class="cursor">Ver Mas</small>
+                        </div>
+                    </ul>
+                </div>
+
+                <!-- dark -->
+                <button id="themeToggle" class="btn boton icon-btn position-relative me-2" title="Cambiar tema">
+                    <i class="bi bi-sun"></i>
+                </button>
+
+                <!-- perfil -->
+                <div class="dropdown">
+                    <button class="avatar-btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                        <div class="position-relative">
+                            <img src="../assets/img/team-4.jpg" alt="Avatar" class="avatar-img">
+                            <span class="status-dot"></span>
+                        </div>
+                        <!-- <i class="bi bi-three-dots-vertical fs-5"></i> -->
+                    </button>
+                    <ul class="dropdown-menu perfil dropdown-menu-dark dropdown-menu-end">
+                        <li class="dropdown-header">
+                            <span>Edwin Cime Chan</span>
+                            <small>Gerente</small>
+                        </li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="#"><i class="bi bi-person"></i> Ver perfil</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="bi bi-graph-up"></i> Analícis</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="bi bi-gear"></i> Ajustes</a></li>
+                        <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- navbar mobile -->
+    <nav class="navbar nav-mobile fixed-bottom d-md-none">
+        <ul class="nav justify-content-around bottom-nav boton-mobile">
+
+            <li class="nav-item">
+                <a class="nav-link active d-flex align-items-center gap-2" onclick="setActive(this)">
+                    <i class="bi bi-house-fill"></i><span>Inicio</span>
+                </a>
+            </li>
+
+            <li class="nav-item position-relative">
+                <a class="nav-link d-flex align-items-center gap-2" onclick="setActive(this)" data-bs-toggle="modal" href="#exampleModalToggle" role="button">
+                    <i class="bi bi-search"></i><span>Busqueda</span>
+                </a>
+            </li>
+
+            <li class="nav-item position-relative">
+                <a class="nav-link" onclick="setActive(this)">
+                    <i class="bi bi-plus-circle"></i>
+                    <!-- <span class="badge-alert"></span> -->
+                    <!-- 🔔 Notificaciones -->
+                </a>
+            </li>
+
+            <li class="nav-item position-relative">
+                <a class="nav-link d-flex align-items-center gap-2" onclick="setActive(this)">
+                    <i class="bi bi-clock-history"></i><span>Cirugia</span>
+                </a>
+            </li>
+
+            <li class="nav-item position-relative">
+                <a class="nav-link d-flex align-items-center gap-2" onclick="setActive(this)">
+                    <i class="bi bi-person"></i><span>Perfil</span>
+                </a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- Contenido web -->
+    <div class="content web d-none d-md-block">
+        <div class="row mt-5">
+            <div class="mt-5">
+                <!-- Top Section -->
+                <div class="header-bar mb-3">
+                    <h4 class="fw-bold">Lista de Cirugias</h4>
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                        <button class="btn btn-outline-primary me-md-2" type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop">CREAR NUEVO</button>
+                    </div>
+                </div>
+
+                <!-- Tabla -->
+                <div class="table-container mb-5">
+                    <div class="search__container m-4">
+                        <input class="search__input" type="text" placeholder="Buscar...">
+                    </div>
+
+                    <table class="table table-striped align-middle table-responsive">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th class="sticky-id"><i class="bi bi-person"></i> Paciente</th>
+                                <th><i class="bi bi-calendar-week"></i> Fecha</th>
+                                <th><i class="bi bi-mortarboard"></i> Medico</th>
+                                <th><i class="bi bi-geo-alt"></i> Hopital</th>
+                                <th><i class="bi bi-flag"></i> Estatus</th>
+                                <th><i class="bi bi-eye"></i> Confirmada</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>1</td>
+                                <td class="sticky-id">EMILI CHAN GARCIA</td>
+                                <td>14 Oct, 2025</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://cdn-icons-png.flaticon.com/512/387/387561.png" class="avatar"> DR. ALEJANDRE
+                                    </div>
+                                </td>
+                                <td>HUMANTI</td>
+                                <td><span class="status delivered">Programada</span></td>
+                                <td>
+                                    <div class="avatar-group mb-2">
+                                        <img src="https://randomuser.me/api/portraits/women/50.jpg" alt="persona">
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dropdown">
+
+                                        <!-- Botones combinados -->
+                                        <div class="btn-group">
+                                            <button class="btn btn-detalle" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                <i class="bi bi-file-earmark-text"></i>
+                                            </button>
+
+                                            <button class="btn btn-arrow dropdown-toggle" data-bs-toggle="dropdown">
+                                                <i class="bi bi-three-dots-vertical"></i>
+                                            </button>
+
+                                            <ul class="dropdown-menu custom-menu">
+                                                <li>
+                                                    <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#modalFechaHora">
+                                                        Reprogramada
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" id="prograBtn">
+                                                        Programar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" id="cancelBtn">
+                                                        Cancelada
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td class="sticky-id">LEA LEWIN</td>
+                                <td>16 Oct, 2025</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://cdn-icons-png.flaticon.com/512/387/387561.png" class="avatar"> DR.HERNANDEZ
+                                    </div>
+                                </td>
+                                <td>CMA PROGRESO</td>
+                                <td><span class="status shipped">Reprogramada</span></td>
+                                <td>
+                                    <div class="avatar-group mb-2">
+                                        <img src="https://randomuser.me/api/portraits/women/50.jpg" alt="persona">
+                                        <img src="https://randomuser.me/api/portraits/men/24.jpg" alt="persona">
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dropdown">
+
+                                        <!-- Botones combinados -->
+                                        <div class="btn-group">
+                                            <button class="btn btn-detalle" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                <i class="bi bi-file-earmark-text"></i>
+                                            </button>
+
+                                            <button class="btn btn-arrow dropdown-toggle" data-bs-toggle="dropdown">
+                                                <i class="bi bi-three-dots-vertical"></i>
+                                            </button>
+
+                                            <ul class="dropdown-menu custom-menu">
+                                                <li>
+                                                    <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#modalFechaHora">
+                                                        Reprogramada
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" id="prograBtn">
+                                                        Programar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" id="cancelBtn">
+                                                        Cancelada
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td class="sticky-id">BARAJAS ACOPA JUAN RAMON</td>
+                                <td>19 Oct, 2025</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://cdn-icons-png.flaticon.com/512/387/387561.png" class="avatar"> DR.VERA
+                                    </div>
+                                </td>
+                                <td>CL.SANTIAGO</td>
+                                <td><span class="status cancelled">Cancelada</span></td>
+                                <td>
+                                    <div class="avatar-group mb-2">
+                                        <img src="https://randomuser.me/api/portraits/women/50.jpg" alt="persona">
+                                        <img src="https://randomuser.me/api/portraits/men/24.jpg" alt="persona">
+                                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="persona">
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dropdown">
+
+                                        <!-- Botones combinados -->
+                                        <div class="btn-group">
+                                            <button class="btn btn-detalle" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                <i class="bi bi-file-earmark-text"></i>
+                                            </button>
+
+                                            <button class="btn btn-arrow dropdown-toggle" data-bs-toggle="dropdown">
+                                                <i class="bi bi-three-dots-vertical"></i>
+                                            </button>
+
+                                            <ul class="dropdown-menu custom-menu">
+                                                <li>
+                                                    <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#modalFechaHora">
+                                                        Reprogramada
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" id="prograBtn">
+                                                        Programar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" id="cancelBtn">
+                                                        Cancelada
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td class="sticky-id">EMILI CHAN GARCIA</td>
+                                <td>30 Oct, 2025</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://cdn-icons-png.flaticon.com/512/387/387561.png" class="avatar"> DR. ALEJANDRE
+                                    </div>
+                                </td>
+                                <td>HUMANTI</td>
+                                <td><span class="status cancelled">Cotizando</span></td>
+                                <td>
+                                    <div class="avatar-group mb-2">
+                                        <!-- <img src="https://randomuser.me/api/portraits/women/50.jpg" alt="persona">
+                                        <img src="https://randomuser.me/api/portraits/men/24.jpg" alt="persona">
+                                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="persona"> -->
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dropdown">
+
+                                        <!-- Botones combinados -->
+                                        <div class="btn-group">
+                                            <button class="btn btn-detalle" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                <i class="bi bi-file-earmark-text"></i>
+                                            </button>
+
+                                            <button class="btn btn-arrow dropdown-toggle" data-bs-toggle="dropdown">
+                                                <i class="bi bi-three-dots-vertical"></i>
+                                            </button>
+
+                                            <ul class="dropdown-menu custom-menu">
+                                                <li>
+                                                    <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#modalFechaHora">
+                                                        Reprogramada
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" id="prograBtn">
+                                                        Programar
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdown-item" id="cancelBtn">
+                                                        Cancelada
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+
+                <!-- Paginador -->
+                <nav aria-label="Page navigation">
+                    <ul class="pagination justify-content-center pagination-modern">
+
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#" tabindex="-1">Anterior</a>
+                        </li>
+
+                        <li class="page-item active">
+                            <a class="page-link" href="#">1</a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">2</a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">3</a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">Siguiente</a>
+                        </li>
+
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <!-- contenido mobile -->
+    <div class="content d-md-none mobile">
+        <h1>hola mundo mobile</h1>
+    </div>
+
+    <!-- Modal Programacion -->
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="staticBackdropLabel">Modal title</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+                    <div class="container text-center">
+                        <!-- Botones superiores -->
+                        <div class="d-flex justify-content-end mb-3">
+                            <button class="top-btn">Nuevo Doctor</button>
+                            <button class="top-btn ms-2">Nuevo Hospital</button>
+                        </div>
+                        <div class="row">
+                            <div class="col-4">
+                                <!-- Doctor -->
+                                <label class="form-label fw-semibold">Doctor a programar</label>
+                                <select class="form-select mb-3">
+                                    <option>Seleccionar</option>
+                                </select>
+                            </div>
+                            <div class="col-4">
+                                <!-- Fecha -->
+                                <label class="form-label fw-semibold">Fecha de la Cirugía</label>
+                                <input type="date" class="form-control mb-3">
+                            </div>
+                            <div class="col-4">
+                                <!-- Seleccionar hospital -->
+                                <label class="form-label fw-semibold">Selecciona el hospital.</label>
+                                <select class="form-select mb-3">
+                                    <option>Seleccionar</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-3">
+                                <div class="switch-group">
+                                    <label class="switch-label">¿Privada?</label>
+                                    <label class="switch-dynamic">
+                                        <input type="checkbox">
+                                        <span class="track"></span>
+                                        <span class="label-text"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-9">
+                                <!-- Treeselect -->
+                                <label class="form-label fw-semibold">Equipo Quirurgico</label>
+                                <div class="treeselect mb-3" id="treeEquipos">
+
+                                    <div class="treeselect-box" onclick="toggleTree('treeEquipos')">
+                                        <div class="treeselect-tags" id="tags-treeEquipos">Busca el Equipo, Placa o Instrumental</div>
+                                    </div>
+
+                                    <div class="treeselect-dropdown">
+
+                                        <input type="text" class="form-control treeselect-search" placeholder="Buscar..." onkeyup="filterTree(event, 'treeEquipos')">
+
+                                        <div class="treeselect-item">
+                                            <label><input type="checkbox" value="Pelvis" onchange="updateTags('treeEquipos')"> Pelvis</label>
+                                        </div>
+
+                                        <div class="treeselect-item">
+                                            <label><input type="checkbox" value="3.5 Acero" onchange="updateTags('treeEquipos')"> 3.5 Acero</label>
+                                        </div>
+
+                                        <div class="treeselect-item">
+                                            <label><input type="checkbox" value="3.5 Titanio" onchange="updateTags('treeEquipos')"> 3.5 Titanio</label>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <!-- Comentario -->
+                                <label class="form-label fw-semibold">Comentarios</label>
+                                <textarea class="form-control mb-3" rows="3" placeholder="Escribe un comentario..."></textarea>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <!-- Título -->
+                                <label class="form-label fw-semibold">Cargo por Liquidar</label>
+
+                                <!-- Botones redondos -->
+                                <div class="d-flex justify-content-between mb-3">
+                                    <button class="round-btn"><i class="bi bi-person"></i></button>
+                                    <button class="round-btn"><i class="bi bi-calendar"></i></button>
+                                    <button class="round-btn"><i class="bi bi-envelope"></i></button>
+                                    <button class="round-btn"><i class="bi bi-camera"></i></button>
+                                </div>
+
+                            </div>
+                            <div class="col-12">
+                                <!-- Mapa -->
+                                <div class="map-box mb-3">
+                                    <div class="map-marker">📍</div>
+                                    <input type="text" class="form-control position-absolute" style="top:10px; left:50%; transform:translateX(-50%); width:85%;" placeholder="Buscar">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <!-- Guardar -->
+                    <button class="btn-save">GUARDAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detalle-->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <!-- <h1 class="modal-title fs-5" id="exampleModalLabel">Cita Programada</h1> -->
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+
+                    <!-- Avatar -->
+                    <div class="avatar-container">
+                        <img src="https://cdn-icons-png.flaticon.com/512/387/387561.png" alt="doctor">
+                        <div class="doctor-name">DR. ALEJANDRE</div>
+                    </div>
+
+                    <!-- Tabs Logic -->
+                    <input type="radio" name="tabs" id="tab-description" checked>
+                    <input type="radio" name="tabs" id="tab-location">
+
+                    <!-- Tabs -->
+                    <div class="tabs-wrapper">
+                        <label for="tab-description" class="tab-btn">Descripción</label>
+                        <label for="tab-location" class="tab-btn">Ubicación</label>
+                    </div>
+
+                    <!-- =============== DESCRIPCIÓN =============== -->
+                    <div id="description-content">
+                        <div class="container mt-3">
+                            <div class="card-custom">
+                                <strong>Cirugía Programada:</strong><br>
+                                <div id="selectedDisplay" class="mt-2 text-dark">Fecha: 19/11/2025, Hora: 8:38:00 p.m.</div>
+                            </div>
+                            <div class="card-custom">
+                                <strong>Nombre del Paciente:</strong><br>EMILI CHAN GARCIA
+                            </div>
+                            <div class="card-custom">
+                                <strong>Hospital donde se realizará la cirugía:</strong><br> Centro Médico de las Américas
+                            </div>
+                            <div class="card-custom">
+                                <strong>Tipo de Cirugía:</strong><br> Privada
+                            </div>
+                            <div class="card-custom">
+                                <strong>Equipo, Placa o Instrumental solicitado:</strong><br> Placa 1/3 de caña vs placa fíbula distal (llavar acero u titanio) + tornillo Canulado (llavar acero y titanio) llevar pinzas maleolares
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- =============== UBICACIÓN =============== -->
+                    <div id="location-content">
+                        <div class="container mt-3">
+
+                            <div class="card-custom">
+                                <strong>Costos:</strong><br> Placa 1/3 de caño acero $6,500<br> Placa 1/3 de caño titanio $7,900<br> Placa fíbula acero $8,500<br> Placa fíbula titanio $9,500<br> Canulado 4.0 acero $3,900 (incluye arandela si lo requiere
+                                el Dr.)<br> Canulado 4.0 titanio $4,600 (incluye arandela si lo requiere el Dr.)
+                            </div>
+
+                            <div class="card-custom">
+                                <strong>Cargo por liquidar corresponde a:</strong><br><br>
+
+                                <button class="tag-btn" disabled><i class="bi bi-person"></i> Paciente</button>
+                                <button class="tag-btn" disabled><i class="bi bi-hospital"></i> Hospital</button>
+                                <button class="tag-btn" disabled><i class="bi bi-mortarboard"></i> Médico</button>
+                                <button class="tag-btn-primary"><i class="bi bi-wallet2"></i> Aseguradora</button>
+                            </div>
+
+                            <div class="card-custom">
+                                <strong>Programada Por:</strong><br> Edwin Cimé
+                            </div>
+
+                            <div class="card-custom">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d983.4200260362575!2d-89.69233472645632!3d21.010426098663537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f5674b0177bfb29%3A0x1173dcedaa3b5277!2sC.%2019A1%20702%2C%20Caucel%2C%2097314%20M%C3%A9rida%2C%20Yuc.!5e0!3m2!1ses-419!2smx!4v1733035269717!5m2!1ses-419!2smx"
+                                    width="100%" height="313px" frameborder="0" style="border:0" allowfullscreen=""></iframe>
+                            </div>
+
+                            <button class="btn-confirmar">CONFIRMAR</button>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                </div> -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Fecha -->
+    <div class="modal fade" id="modalFechaHora" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-sm">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <!-- <h5 class="modal-title" id="modalTitle">Selecciona fecha y hora</h5> -->
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <label for="dtInput" class="form-label">Elige fecha y hora:</label>
+                    <input id="dtInput" type="datetime-local" class="form-control">
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button id="saveBtn" type="button" class="btn btn-success">Guardar</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/dataTables.buttons.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.bootstrap5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/vfs_fonts.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.html5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.print.min.js"></script>
+    <!--  -->
+    <script>
+        function setActive(el) {
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+
+            el.classList.add('active');
+        }
+
+        const themeToggle = document.getElementById("themeToggle");
+        const body = document.body;
+
+        // Dark/Light mode toggle
+        if (localStorage.getItem("theme") === "dark") {
+            body.classList.add("dark");
+            themeToggle.innerHTML = '<i class="bi bi-moon"></i>';
+        }
+
+        themeToggle.addEventListener("click", () => {
+            body.classList.toggle("dark");
+            if (body.classList.contains("dark")) {
+                localStorage.setItem("theme", "dark");
+                themeToggle.innerHTML = '<i class="bi bi-moon"></i>';
+            } else {
+                localStorage.setItem("theme", "light");
+                themeToggle.innerHTML = '<i class="bi bi-sun"></i>';
+            }
+        });
+    </script>
+    <script>
+        const dtInput = document.getElementById("dtInput");
+        const saveBtn = document.getElementById("saveBtn");
+        const selectedDisplay = document.getElementById("selectedDisplay");
+
+        // Formatear la fecha seleccionada
+        function formatDateForDisplay(value) {
+            if (!value) return "— No hay fecha —";
+            const d = new Date(value);
+            if (isNaN(d)) return value;
+            return d.toLocaleString();
+        }
+
+        // Guardar fecha
+        saveBtn.addEventListener("click", () => {
+            const val = dtInput.value;
+            selectedDisplay.textContent = formatDateForDisplay(val);
+
+            // Cerrar modal
+            const modal = bootstrap.Modal.getInstance(document.getElementById("modalFechaHora"));
+            modal.hide();
+        });
+    </script>
+    <script>
+        // CLICK → abrir SWEETALERT de confirmación
+        document.getElementById("cancelBtn").addEventListener("click", function(e) {
+            e.preventDefault();
+
+            Swal.fire({
+                title: "¿Deseas cancelar esta cirugia?",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonText: "Sí, cancelar",
+                cancelButtonText: "No",
+                reverseButtons: true,
+                timer: 6000,
+                timerProgressBar: true,
+                customClass: {
+                    confirmButton: 'swal2-confirm',
+                    cancelButton: 'swal2-cancel',
+                }
+            }).then((result) => {
+
+                if (result.isConfirmed) {
+
+                    // Segundo SWEETALERT → éxito
+                    Swal.fire({
+                        title: "Cancelada correctamente",
+                        icon: "success",
+                        timer: 3000,
+                        timerProgressBar: true,
+                        showConfirmButton: false,
+                        background: "#ffffff",
+                        color: "#65A42E",
+                    });
+                }
+            });
+
+        });
+    </script>
+    <script>
+        // CLICK → abrir SWEETALERT de confirmación
+        document.getElementById("prograBtn").addEventListener("click", function(e) {
+            e.preventDefault();
+
+            Swal.fire({
+                title: "¿Deseas programar esta cirugia?",
+                // text: "You won't be able to revert this!",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonText: "Sí, programar",
+                cancelButtonText: "No",
+                reverseButtons: true,
+                timer: 6000,
+                timerProgressBar: true,
+                customClass: {
+                    confirmButton: 'swal2-confirm',
+                    cancelButton: 'swal2-cancel',
+                }
+            }).then((result) => {
+
+                if (result.isConfirmed) {
+
+                    // Segundo SWEETALERT → éxito
+                    Swal.fire({
+                        title: "Programada correctamente",
+                        icon: "success",
+                        timer: 3000,
+                        timerProgressBar: true,
+                        showConfirmButton: false,
+                        background: "#ffffff",
+                        color: "#65A42E",
+                    });
+                }
+            });
+
+        });
+    </script>
+    <script>
+        /* Mostrar/Ocultar TreeSelect */
+        function toggleTree(id) {
+            const dropdown = document.querySelector(`#${id} .treeselect-dropdown`);
+            dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+        }
+
+        /* Actualizar tags seleccionados */
+        function updateTags(id) {
+            const container = document.querySelector(`#${id}`);
+            const tagsBox = container.querySelector(".treeselect-tags");
+            tagsBox.innerHTML = "";
+
+            const checkboxes = container.querySelectorAll("input[type='checkbox']:checked");
+
+            checkboxes.forEach(cb => {
+                const tag = document.createElement("div");
+                tag.classList.add("tag");
+                tag.innerHTML = `${cb.value} <span class="remove" onclick="removeTag('${id}','${cb.value}')">×</span>`;
+                tagsBox.appendChild(tag);
+            });
+        }
+
+        /* Eliminar Tag */
+        function removeTag(id, value) {
+            const container = document.querySelector(`#${id}`);
+            const checkboxes = container.querySelectorAll("input[type='checkbox']");
+
+            checkboxes.forEach(cb => {
+                if (cb.value === value) cb.checked = false;
+            });
+
+            updateTags(id);
+        }
+
+        /* Filtro interno */
+        function filterTree(event, id) {
+            const search = event.target.value.toLowerCase();
+            const items = document.querySelectorAll(`#${id} .treeselect-item`);
+
+            items.forEach(item => {
+                const text = item.innerText.toLowerCase();
+                item.style.display = text.includes(search) ? "block" : "none";
+            });
+        }
+    </script>
+
+</body>
+
+</html>

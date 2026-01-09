@@ -1,0 +1,111 @@
+.notif .list-group-item:first-child {
+    border-top-left-radius: initial;
+    border-top-right-radius: initial;
+}
+
+.notif .list-group-item:last-child {
+    border-bottom-right-radius: initial;
+    border-bottom-left-radius: initial;
+}
+
+.notif .list-group-item-action:hover {
+    background-color: #f0f4ff;
+}
+
+.notif .dropdown-menu[data-bs-popper] {
+    top: 100%;
+    right: 0 !important;
+    margin-top: var(--bs-dropdown-spacer);
+}
+
+.notif .dropdown-menu {
+    right: 0;
+}
+
+.notif .dropdown-toggle::after {
+    display: none;
+}
+
+.notif .dropdown-menu {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 14px;
+    padding: 12px 0;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    min-width: 200px;
+    animation: fadeSlide 0.25s ease forwards;
+    width: 400px !important;
+}
+
+.notif .dropdown-item {
+    color: #8C8C8D;
+    font-weight: 500;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.notif .dropdown-item:hover {
+    background-color: #5188D1;
+    color: #f1f1f1;
+}
+
+.notif .dropdown-item .i:hover {
+    color: #f1f1f1 !important;
+}
+
+.notif .dropdown-header {
+    color: #8C8C8D;
+    font-weight: 600;
+    padding: 10px 16px;
+}
+
+.notif .dropdown-header small {
+    display: block;
+    color: #8a8a8a;
+    font-weight: 400;
+}
+
+.notif .dropdown .bi {
+    color: #8C8C8D;
+    font-size: 24px;
+}
+
+.notif .dropdown-item .bi:hover {
+    color: #f1f1f1 !important;
+}
+
+.notif {
+    position: relative;
+    display: inline-block;
+}
+
+.badge-anim {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #ef4444;
+    color: #fff;
+    font-size: .65rem;
+    padding: 4px 9px;
+    border-radius: 999px;
+    animation: pulse 1.8s infinite;
+    box-shadow: 0 6px 18px rgba(239, 68, 68, 0.18);
+    transform-origin: center;
+}
+
+.icon-btn {
+    width: 38px;
+    display: inline-grid;
+    place-items: center;
+    border-radius: 50px;
+    padding: .35rem;
+    transition: transform .12s ease;
+}
+
+.icon-btn:active {
+    transform: scale(.92);
+}

@@ -1,0 +1,106 @@
+.demo-top {
+    max-width: 1100px;
+    margin: 24px auto;
+}
+
+#calendar {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 18px;
+    border-radius: 6px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+}
+
+.fc .fc-toolbar-title {
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.month-title {
+    font-weight: 600;
+    color: #6c757d;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+
+.report-img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.small-text {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.fc .fc-button-primary {
+    background-color: #5188D1;
+    border-color: #4574b3;
+}
+
+.fc .fc-button-primary:hover {
+    background-color: #4b7cbd !important;
+    border-color: #406da8 !important;
+    color: var(--fc-button-text-color);
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active,
+.fc .fc-button-primary:not(:disabled):active {
+    background-color: #4b7cbd !important;
+    border-color: #406da8 !important;
+    color: var(--fc-button-text-color);
+}
+
+.fc .fc-button-primary:disabled {
+    background-color: #8d8f93;
+    border-color: #8d8f93;
+    color: #fff;
+}
+
+.fc-col-header-cell a {
+    color: #8d8f93;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+.fc-daygrid-day-top a {
+    color: #8d8f93;
+    text-decoration: none;
+}
+
+
+/* Estilos del popover/mini calendario */
+
+.mini-cal {
+    position: absolute;
+    min-width: 260px;
+    max-width: 320px;
+    background: #fff;
+    border-radius: .6rem;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, .12);
+    padding: .75rem;
+    z-index: 1080;
+    transform-origin: top right;
+    animation: pop .12s ease-out;
+}
+
+.mini-cal .form-control[type="datetime-local"] {
+    padding: .45rem .5rem;
+    font-size: .95rem;
+}
+
+
+/* Flecha del popover */
+
+.mini-cal::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    right: 18px;
+    width: 14px;
+    height: 14px;
+    background: #fff;
+    transform: rotate(45deg);
+    box-shadow: -2px -2px 4px rgba(0, 0, 0, .03);
+}

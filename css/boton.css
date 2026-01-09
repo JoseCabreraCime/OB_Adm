@@ -1,0 +1,146 @@
+.btn-check:active+.btn,
+.btn-check:checked+.btn,
+.btn.active,
+.btn.show,
+.btn:active {
+    color: var(--bs-btn-active-color);
+    background-color: var(--bs-btn-active-bg);
+    border-color: transparent !important;
+    transform: none;
+}
+
+.btn:hover {
+    color: var(--bs-btn-hover-color);
+    background-color: var(--bs-btn-hover-bg);
+    border-color: transparent !important;
+    transform: none;
+}
+
+.btn-primary {
+    background-color: #5188D1;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #5894e4 !important;
+}
+
+.btn-primary.active {
+    background-color: #5188D1 !important;
+}
+
+.btn-outline-primary {
+    border-color: #5188D1;
+    color: #5188D1;
+}
+
+.btn-outline-primary:active {
+    background-color: #5188D1 !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+    background-color: #5188D1 !important;
+    color: #fff;
+    border-color: #5188D1;
+}
+
+.btn-success {
+    background-color: #65A42E !important;
+    border-color: #65A42E;
+}
+
+.btn-outline-success {
+    border-color: #65A42E;
+    color: #65A42E;
+}
+
+.btn .dropdown i {
+    pointer-events: none;
+}
+
+.boton {
+    background-color: #f8f9fa;
+    color: #000;
+    border-color: #f8f9fa;
+}
+
+.boton:hover,
+.boton:focus,
+.boton:active {
+    background-color: #d3d4d5;
+    border-color: #f8f9fa !important;
+}
+
+
+/* Botón flecha */
+
+.btn-arrow {
+    color: #8C8C8D;
+    padding: 10px 12px;
+}
+
+.btn-detalle:checked,
+.btn-detalle:hover,
+.btn-detalle:focus,
+.btn-detalle:active {
+    color: #8C8C8D;
+    border-radius: 8px 8px 8px 8px;
+    border-color: transparent;
+    padding: 10px 12px;
+}
+
+.btn-save {
+    width: 100%;
+    padding: 12px;
+    background: #3b8beb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.btn-save:hover {
+    background: #2d7ccc;
+}
+
+.top-btn {
+    background: #3b8beb;
+    color: white;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 6px 20px;
+    border: none;
+}
+
+.top-btn:hover {
+    background: #2d7ccc;
+}
+
+.btn-confirmar {
+    width: 100%;
+    background: #5188D1;
+    border: none;
+    color: white;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 10px;
+    margin-top: 10px;
+    transition: transform .2s ease;
+}
+
+.btn-confirmar:hover {
+    transform: scale(1.02);
+}
+
+.btn-map {
+    background: #5188D1;
+    color: #fff;
+    border-radius: 10px;
+    padding: 6px 12px;
+    float: right;
+    font-size: .85rem;
+}

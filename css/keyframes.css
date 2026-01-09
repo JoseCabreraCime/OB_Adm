@@ -1,0 +1,98 @@
+ @keyframes fadeIn {
+     from {
+         opacity: 0;
+         transform: translateY(10px);
+     }
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+ 
+ @keyframes fadeSlide {
+     from {
+         opacity: 0;
+         transform: translateY(-10px);
+     }
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+ /* Animación que va de width 0 -> full -> mantener -> ocultar */
+ 
+ @keyframes type-and-hide {
+     /* 0% -> empezar a escribir */
+     0% {
+         width: 0ch;
+         opacity: 1
+     }
+     20% {
+         /* escribir hasta el final (20% del ciclo) */
+         width: var(--w);
+         opacity: 1;
+     }
+     50% {
+         /* mantener visible */
+         width: var(--w);
+         opacity: 1;
+     }
+     60% {
+         /* comenzar a ocultar */
+         opacity: 0;
+         width: var(--w);
+     }
+     100% {
+         /* ya oculto al final del ciclo */
+         width: 0ch;
+         opacity: 0;
+     }
+ }
+ 
+ @keyframes pop {
+     from {
+         opacity: 0;
+         transform: translateY(-6px) scale(.98);
+     }
+     to {
+         opacity: 1;
+         transform: translateY(0) scale(1);
+     }
+ }
+ 
+ @keyframes fadeIn {
+     from {
+         opacity: 0;
+         transform: translateY(8px);
+     }
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+ 
+ @keyframes floatUp {
+     from {
+         opacity: 0;
+         transform: translateY(12px);
+     }
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+ 
+ @keyframes pulse {
+     0% {
+         transform: scale(1);
+         opacity: 1;
+     }
+     50% {
+         transform: scale(1.12);
+         opacity: .85;
+     }
+     100% {
+         transform: scale(1);
+         opacity: 1;
+     }
+ }

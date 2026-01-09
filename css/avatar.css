@@ -1,0 +1,78 @@
+/* Avatar */
+
+.avatar-group {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.avatar-group img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    margin-right: -8px;
+    object-fit: cover;
+    transition: transform 0.2s;
+}
+
+.avatar-group img:hover {
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+.avatar-btn {
+    background-color: transparent;
+    border-radius: 16px;
+    padding: 6px 12px;
+    display: flex;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.avatar-btn:hover {
+    background-color: transparent;
+}
+
+.avatar-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+    position: relative;
+}
+
+.status-dot {
+    position: absolute;
+    bottom: 3px;
+    right: 3px;
+    width: 10px;
+    height: 10px;
+    background-color: #00ff57;
+    border-radius: 50%;
+    border: 1px solid #8C8C8D;
+}
+
+
+/* Avatar */
+
+.avatar-container {
+    text-align: center;
+    /* margin-top: 20px; */
+    animation: fadeIn .6s ease-out forwards;
+}
+
+.avatar-container img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform .3s ease;
+}
+
+.avatar-container img:hover {
+    transform: scale(1.02);
+}

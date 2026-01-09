@@ -1,0 +1,18 @@
+/* Personalización del SweetAlert */
+
+.swal2-popup {
+    border-radius: 18px !important;
+}
+
+.swal2-confirm {
+    background-color: #65A42E !important;
+    border-radius: 8px !important;
+    padding: 8px 20px !important;
+}
+
+.swal2-cancel {
+    background-color: #cfcfcf !important;
+    color: #333 !important;
+    border-radius: 8px !important;
+    padding: 8px 20px !important;
+}

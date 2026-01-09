@@ -1,0 +1,344 @@
+/* Principal */
+
+ :root {
+    --cycle: 6s;
+    --card: #ffffff;
+    --border: #e6e7e9;
+    /* duración total del ciclo (cambiar si agregas más frases) */
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #fff;
+    padding: 0px !important;
+}
+
+.web {
+    /* margin-left: 240px; */
+    padding: 30px;
+    transition: margin-left 0.3s;
+    background: #F7F6F6;
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+
+/* Contenedor del typing */
+
+.typing-wrap {
+    display: inline-block;
+    font-size: .875em;
+    position: relative;
+    color: var(--text);
+    min-width: 38%;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+
+/* Las frases (cada span es una frase). Usamos ancho en ch para simular el tipeo con steps() */
+
+.typing {
+    position: relative;
+    height: 1.3em;
+    display: block;
+}
+
+.typing span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    display: inline-block;
+    /* El ancho final se da por la variable --w (en ch) por frase */
+    width: 0ch;
+    /* animacion que escribe y luego desaparece */
+    animation: type-and-hide var(--cycle) linear infinite;
+    /* usar pasos para efecto "carácter por carácter" */
+    animation-timing-function: steps(var(--steps), end);
+}
+
+
+/* Cada frase debe tener retraso (stagger) para que se escriban en secuencia.
+       Ajusta --delay para posicionarlas en el ciclo total (--cycle). */
+
+.typing span.phrase-1 {
+    --w: 40ch;
+    --steps: 40;
+    animation-delay: 0s;
+    --delay: var(--cycle);
+}
+
+
+/* Pequeña transición al pasar el mouse (acento) */
+
+.typing-wrap:hover::after {
+    transform: scaleX(1.1);
+}
+
+
+/* Inputs con borde suave */
+
+.form-control,
+.form-select {
+    border-radius: 12px;
+    border: 1px solid #ced4da;
+}
+
+
+/* ====== TREESELECT STYLES ====== */
+
+.treeselect {
+    position: relative;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.treeselect-box {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 6px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    cursor: pointer;
+    background: #fff;
+    min-height: 45px;
+}
+
+.treeselect-box:hover {
+    border-color: #5c9cf5;
+}
+
+.treeselect-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    background: #e8f1ff;
+    border: 1px solid #bcd7ff;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.tag .remove {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.treeselect-dropdown {
+    position: absolute;
+    top: 52px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 20;
+    display: none;
+}
+
+.treeselect-search {
+    margin-bottom: 10px;
+}
+
+.treeselect-item {
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+.treeselect-item:hover {
+    background: #eff6ff;
+}
+
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+
+/* Botones redondos */
+
+.round-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #3b8beb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    border: none;
+}
+
+.round-btn:hover {
+    background: #2d7ccc;
+}
+
+
+/* Mapa */
+
+.map-box {
+    background: #e7e7e7;
+    border-radius: 15px;
+    padding: 15px;
+    height: 180px;
+    position: relative;
+}
+
+.map-box input {
+    background: white;
+    border-radius: 20px;
+    padding-left: 35px;
+}
+
+
+/* Ubicación icon */
+
+.map-marker {
+    position: absolute;
+    left: 30px;
+    top: 60px;
+    font-size: 28px;
+    color: #444;
+}
+
+
+/* ===== SWITCH MODERNO con etiquetas dinámicas ===== */
+
+.switch-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 25px;
+    align-items: center;
+}
+
+.switch-label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.switch-dynamic {
+    --track-off: #d5d5d5;
+    --track-on: #4a90e2;
+    --thumb: #fff;
+    --text-off: #7a7a7a;
+    --text-on: #fff;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    position: relative;
+    width: 80px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.switch-dynamic input {
+    display: none;
+}
+
+
+/* Track */
+
+.switch-dynamic .track {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: var(--track-off);
+    border-radius: 40px;
+    transition: 0.35s cubic-bezier(.4, 0, .2, 1);
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Thumb */
+
+.switch-dynamic .track::before {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    left: 4px;
+    top: 4px;
+    background: var(--thumb);
+    border-radius: 50%;
+    box-shadow: var(--shadow);
+    transition: 0.35s cubic-bezier(.4, 0, .2, 1);
+}
+
+
+/* Texto dinámico SI/NO */
+
+.switch-dynamic .label-text {
+    position: absolute;
+    font-size: 16px;
+    font-weight: 600;
+    pointer-events: none;
+    transition: opacity .25s ease, transform .25s ease;
+}
+
+
+/* NO cuando está apagado */
+
+.switch-dynamic input:not(:checked)~.label-text {
+    color: var(--text-off);
+    right: 15px;
+}
+
+.switch-dynamic input:not(:checked)~.label-text::before {
+    content: "NO";
+}
+
+
+/* SI cuando está encendido */
+
+.switch-dynamic input:checked~.label-text {
+    color: var(--text-on);
+    left: 15px;
+}
+
+.switch-dynamic input:checked~.label-text::before {
+    content: "SI";
+}
+
+
+/* Movimiento del thumb */
+
+.switch-dynamic input:checked+.track::before {
+    transform: translateX(40px);
+}
+
+
+/* Hover micro-interacción */
+
+.switch-dynamic:hover .track::before {
+    transform: scale(1.08);
+}
+
+
+/* Colores opcionales */
+
+.switch-dynamic.blue {
+    --track-on: #2196f3;
+}
+
+.switch-dynamic.green {
+    --track-on: #4caf50;
+}
